@@ -1,0 +1,34 @@
+{
+  "name": "thinkorswim-scalping-bot",
+  "version": "1.0.0",
+  "description": "Scalping and day trading bot using Level 2 and Time & Sales data (supports multiple data providers)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "trading",
+    "scalping",
+    "level2",
+    "time-and-sales",
+    "day-trading",
+    "alpaca",
+    "interactive-brokers",
+    "polygon"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {
+    "@alpacahq/alpaca-trade-api": "^3.0.3",
+    "@stoqey/ib": "^1.5.3",
+    "@polygon.io/client-js": "^15.0.0"
+  }
+}

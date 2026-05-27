@@ -1,0 +1,17 @@
+# ThinkOrSwim Day Trading Bot - Python Dependencies
+
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+pytz>=2024.1  # Timezone support for market hours
+websocket-client>=1.6.0  # Schwab Streaming API (WebSocket)
+
+# Web dashboard (optional, for future use)
+flask>=3.0.0
+
+# Data analysis (for strategies)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Technical indicators (optional)
+# ta-lib  # Uncomment if you want to use TA-Lib for technical analysis

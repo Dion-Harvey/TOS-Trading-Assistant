@@ -1,0 +1,37 @@
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+data/
+*.csv
+
+# Sensitive config — never commit real credentials
+config/api_keys.json
+config/tokens.json
+
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build
+dist/
+build/
